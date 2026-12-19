@@ -18,6 +18,7 @@ Static GitHub Pages site for [walletify.org](https://www.walletify.org). Turkish
 | `/en/delete-account` | `en/delete-account.md` | English Account Deletion instructions |
 | `/android` | `android.html` | Redirect → Google Play |
 | `/ios` | `ios.html` | Redirect → App Store |
+| `/landing/` | `landing.html` | Redirect → `/` tagged `utm_source=app_store` (App Store marketing/support URL) |
 
 ---
 
@@ -39,6 +40,7 @@ walletify-legal-pages/
 │   └── delete-account.md # English account deletion (/en/delete-account)
 ├── android.html          # Store redirect (/android)
 ├── ios.html              # Store redirect (/ios)
+├── landing.html          # App Store listing URL → home with UTM tags (/landing/)
 ├── privacy.md            # Turkish privacy policy (/privacy)
 ├── terms.md              # Turkish terms of service (/terms)
 ├── delete-account.md     # Turkish account deletion (/delete-account)

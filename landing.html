@@ -1,0 +1,29 @@
+---
+permalink: /landing/
+layout: none
+---
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <!-- App Store marketing/support URLs point here (fastlane metadata). Keep
+       the URL stable; forward to the home page and tag the visit's source. -->
+  <meta http-equiv="refresh" content="0;url=/?utm_source=app_store&amp;utm_medium=store_listing&amp;utm_campaign=landing">
+  <link rel="canonical" href="https://www.walletify.org/">
+  <meta name="robots" content="noindex">
+  <title>Walletify</title>
+  <script>
+    (function () {
+      var q = window.location.search;
+      if (!q || q.indexOf('utm_source=') === -1) {
+        q = '?utm_source=app_store&utm_medium=store_listing&utm_campaign=landing';
+      }
+      window.location.replace('/' + q + window.location.hash);
+    })();
+  </script>
+</head>
+<body>
+  <p>Yönlendiriliyor… / Redirecting…<br>
+  <a href="/?utm_source=app_store&amp;utm_medium=store_listing&amp;utm_campaign=landing">Walletify</a></p>
+</body>
+</html>
