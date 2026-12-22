@@ -9,3 +9,10 @@ defaults:
       path: ""
     values:
       layout: default
+
+# Repo docs, not site pages (HANDBOOK.md contains Liquid examples that break the build).
+exclude:
+  - HANDBOOK.md
+  - README.md
+  - CLAUDE.md
+  - AGENTS.md
